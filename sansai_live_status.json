@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-06 10:46:31",
+  "updated_at": "2026-12-06 11:42:50",
   "wind_sansai": {
-    "time": "2026-12-06T17:45",
+    "time": "2026-12-06T18:30",
     "interval": 900,
-    "temperature_2m": 24.7,
-    "relative_humidity_2m": 63,
-    "wind_speed_10m": 5.5,
-    "wind_direction_10m": 157
+    "temperature_2m": 23.7,
+    "relative_humidity_2m": 65,
+    "wind_speed_10m": 2.5,
+    "wind_direction_10m": 159
   },
   "active_hotspots_count": 0,
   "active_hotspots": []
